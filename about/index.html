@@ -17,8 +17,11 @@
 <meta property="og:description" content="Darija Meško, founder of Thrive Through HR: career coach and HR consultant with 12+ years of experience across different sectors and HR, in Slovenia, Germany and the UAE.">
 <meta property="og:url" content="https://www.darijamesko.com/about/">
 <meta property="og:image" content="https://www.darijamesko.com/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Darija Meško in Ljubljana">
+<meta name="twitter:image" content="https://www.darijamesko.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2A0E28">
 <link rel="preload" href="/assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -81,7 +84,7 @@ a{color:inherit}
 @keyframes draw{to{stroke-dashoffset:0}}
 .tag{font-size:17px;line-height:1.55;margin:0 0 34px;color:var(--text);max-width:34em}
 .ctas{display:flex;flex-wrap:wrap;gap:18px}
-.label-btn{display:inline-flex;align-items:center;gap:14px;min-width:250px;justify-content:center;padding:20px 34px;background:url(/assets/label-kraft.webp) center/100% 100% no-repeat;color:var(--ink);font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.label-btn{display:inline-flex;align-items:center;gap:14px;min-width:250px;justify-content:center;padding:20px 34px;background:url(/assets/label-kraft.webp) center/100% 100% no-repeat;color:var(--ink);font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .3s;--tsf:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
 .label-btn:nth-child(2){transform:rotate(-1.5deg)}
 .label-btn:hover{transform:translateY(-3px) rotate(-1deg)}
 .label-btn .ar{transition:transform .3s}.label-btn:hover .ar{transform:translateX(5px)}
@@ -120,7 +123,7 @@ a{color:inherit}
 .group-label h2{white-space:nowrap;margin:0;font-family:'Great Vibes',cursive;font-weight:400;font-size:39.1px;color:var(--ink);line-height:1.1}
 .group-label:after{content:"";position:absolute;left:30px;right:30px;bottom:12px;height:2px;background:var(--rose-ink);opacity:.6;border-radius:2px}
 .card{position:relative;text-decoration:none;color:inherit;display:block}
-.pol{position:relative;container-type:inline-size;transition:transform .45s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 18px 26px rgba(0,0,0,.45))}
+.pol{position:relative;container-type:inline-size;transition:transform .45s cubic-bezier(.2,.8,.2,1);--tsf:drop-shadow(0 18px 26px rgba(0,0,0,.45))}
 .card.rec .pol{transform:rotate(-2.5deg)}
 .card.ws .pol{transform:rotate(2deg)}
 .card.coach .pol{transform:rotate(-2deg)}
@@ -288,7 +291,7 @@ footer li a{text-decoration:none;opacity:.9}footer li a:hover{color:var(--gold-2
 body{background:#22071C url(/assets/about-bg.webp) center top/max(100%,1200px) auto repeat-y}
 main{overflow-x:clip}
 .uline{display:block;width:min(300px,70%);height:16px;overflow:visible}
-.paper{position:relative;background:url(/assets/ind2-paper.webp) center/100% 100% no-repeat;color:var(--ink);filter:drop-shadow(0 16px 24px rgba(0,0,0,.4))}
+.paper{position:relative;background:url(/assets/ind2-paper.webp) center/100% 100% no-repeat;color:var(--ink);--tsf:drop-shadow(0 16px 24px rgba(0,0,0,.4))}
 .hand{font-family:'Shadows Into Light Two',cursive;font-weight:400;color:var(--cream);line-height:1}
 .gline{display:block;height:14px;flex:1;min-width:60px;overflow:visible}
 .sh{display:flex;align-items:center;gap:22px;margin:0 0 34px}
@@ -329,7 +332,7 @@ main{overflow-x:clip}
 .sh .hand{font-size:clamp(45.9px,4.76vw,66.3px)}
 .jr{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
 .jr::before{content:"";position:absolute;left:-8px;right:-8px;top:6px;height:2px;background:linear-gradient(90deg,transparent,#D4AF6A 4%,#D4AF6A 96%,transparent)}
-.jr li{position:relative;padding:22px 14px 26px;text-align:center;background:url(/assets/note-tall.webp) center/100% 100% no-repeat;color:var(--ink);filter:drop-shadow(0 10px 16px rgba(0,0,0,.4));margin-top:14px;display:flex;flex-direction:column;align-items:center}
+.jr li{position:relative;padding:22px 14px 26px;text-align:center;background:url(/assets/note-tall.webp) center/100% 100% no-repeat;color:var(--ink);--tsf:drop-shadow(0 10px 16px rgba(0,0,0,.4));margin-top:14px;display:flex;flex-direction:column;align-items:center}
 .jr li:nth-child(odd){transform:rotate(-.8deg)}
 .jr li:nth-child(even){transform:rotate(.9deg)}
 .jr li.pk{background-image:url(/assets/about-note-pink.webp)}
@@ -343,7 +346,7 @@ main{overflow-x:clip}
 .ab-c{padding:40px 0 30px}
 .ab-c h2{font-family:Prata,Georgia,serif;font-weight:400;font-size:clamp(27.2px,3.06vw,40.8px);color:#F2C9D8;line-height:1.1}
 .cr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.cr li{display:flex;align-items:center;gap:14px;padding:22px 18px;min-height:96px;background:url(/assets/ind2-paper.webp) center/100% 100% no-repeat;color:var(--ink);font-size:15px;line-height:1.3;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.cr li{display:flex;align-items:center;gap:14px;padding:22px 18px;min-height:96px;background:url(/assets/ind2-paper.webp) center/100% 100% no-repeat;color:var(--ink);font-size:15px;line-height:1.3;--tsf:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
 .cr li:nth-child(3n+1){transform:rotate(-.6deg)}
 .cr li:nth-child(3n+2){transform:rotate(.5deg)}
 .cr svg{flex:none;width:44px;height:44px;color:#5A1340}
@@ -417,6 +420,14 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 @media (min-width:1001px) and (max-width:1100px){header.top .wrap{gap:12px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}.brand{gap:10px}.brand img{width:60px}header.top .nav{gap:9px}}
 @media (max-width:420px){header.top .wrap{gap:10px}.brand{gap:8px;min-width:0}.brand img{width:46px}.brand b{font-size:12.5px;letter-spacing:.03em}.brand small{font-size:9px;letter-spacing:.16em}.burger{padding:9px 11px;font-size:12.5px;flex:none}}
 @media (max-width:340px){.brand img{width:38px}.brand b{font-size:11.5px;letter-spacing:.02em}.brand small{letter-spacing:.1em}}
+</style>
+<style data-ts="1">
+/* textshadow.py: shadows drawn behind text, see source/textshadow.py */
+.cr li,.jr li,.label-btn,.paper{filter:none!important;isolation:isolate}
+.cr li,.label-btn{position:relative}
+.cr li::after,.jr li::after,.label-btn::after,.paper::after{content:"";position:absolute;inset:0;z-index:-1;background:inherit;filter:var(--tsf);pointer-events:none}
+.pol{filter:none!important}
+.pol>img,.pol>picture>img,.pol::before{filter:var(--tsf)}
 </style>
 </head>
 <body>

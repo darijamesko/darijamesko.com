@@ -17,8 +17,11 @@
 <meta property="og:description" content="Contact Darija Meško about career coaching, team workshops, recruiting, or PR and marketing collaborations.">
 <meta property="og:url" content="https://www.darijamesko.com/contact/">
 <meta property="og:image" content="https://www.darijamesko.com/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Darija Meško in Ljubljana">
+<meta name="twitter:image" content="https://www.darijamesko.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2A0E28">
 <link rel="preload" href="/assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -81,7 +84,7 @@ a{color:inherit}
 @keyframes draw{to{stroke-dashoffset:0}}
 .tag{font-size:17px;line-height:1.55;margin:0 0 34px;color:var(--text);max-width:34em}
 .ctas{display:flex;flex-wrap:wrap;gap:18px}
-.label-btn{display:inline-flex;align-items:center;gap:14px;min-width:250px;justify-content:center;padding:20px 34px;background:url(/assets/label-kraft.webp) center/100% 100% no-repeat;color:var(--ink);font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.label-btn{display:inline-flex;align-items:center;gap:14px;min-width:250px;justify-content:center;padding:20px 34px;background:url(/assets/label-kraft.webp) center/100% 100% no-repeat;color:var(--ink);font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .3s;--tsf:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
 .label-btn:nth-child(2){transform:rotate(-1.5deg)}
 .label-btn:hover{transform:translateY(-3px) rotate(-1deg)}
 .label-btn .ar{transition:transform .3s}.label-btn:hover .ar{transform:translateX(5px)}
@@ -120,7 +123,7 @@ a{color:inherit}
 .group-label h2{white-space:nowrap;margin:0;font-family:'Great Vibes',cursive;font-weight:400;font-size:39.1px;color:var(--ink);line-height:1.1}
 .group-label:after{content:"";position:absolute;left:30px;right:30px;bottom:12px;height:2px;background:var(--rose-ink);opacity:.6;border-radius:2px}
 .card{position:relative;text-decoration:none;color:inherit;display:block}
-.pol{position:relative;container-type:inline-size;transition:transform .45s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 18px 26px rgba(0,0,0,.45))}
+.pol{position:relative;container-type:inline-size;transition:transform .45s cubic-bezier(.2,.8,.2,1);--tsf:drop-shadow(0 18px 26px rgba(0,0,0,.45))}
 .card.rec .pol{transform:rotate(-2.5deg)}
 .card.ws .pol{transform:rotate(2deg)}
 .card.coach .pol{transform:rotate(-2deg)}
@@ -284,7 +287,7 @@ footer li a{text-decoration:none;opacity:.9}footer li a:hover{color:var(--gold-2
   footer .cols{grid-template-columns:1fr;gap:30px}
 }
 
-.fcard{position:relative;padding:58px clamp(26px,5vw,60px) 54px;background:url(/assets/ind2-paper.webp) center/100% 100% no-repeat;color:var(--ink);filter:drop-shadow(0 22px 34px rgba(0,0,0,.5));transform:rotate(.6deg)}
+.fcard{position:relative;padding:58px clamp(26px,5vw,60px) 54px;background:url(/assets/ind2-paper.webp) center/100% 100% no-repeat;color:var(--ink);--tsf:drop-shadow(0 22px 34px rgba(0,0,0,.5));transform:rotate(.6deg)}
 .fcard .tape{position:absolute;top:-22px;left:50%;width:170px;transform:translateX(-50%) rotate(-3deg)}
 .fcard .clip{position:absolute;top:-34px;right:10%;left:auto;width:36px;transform:rotate(12deg)}
 .fcard h2{font-family:Prata,Georgia,serif;font-weight:400;font-size:clamp(25.5px,2.55vw,34px);margin:0 0 4px;color:var(--plum)}
@@ -324,7 +327,7 @@ body{background:#22071C url(/assets/ind2-bg.webp) center top/100% auto repeat-y}
 .ct .wrap.g{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
 .who{display:grid;gap:26px;padding-top:20px}
 .who h2{font-family:'Shadows Into Light Two',cursive;font-weight:400;color:var(--cream);font-size:28.9px;margin:0 0 4px;transform:rotate(-2deg)}
-.stk{position:relative;padding:30px 30px 30px 32px;color:var(--ink);background:center/100% 100% no-repeat;filter:drop-shadow(0 12px 18px rgba(0,0,0,.4))}
+.stk{position:relative;padding:30px 30px 30px 32px;color:var(--ink);background:center/100% 100% no-repeat;--tsf:drop-shadow(0 12px 18px rgba(0,0,0,.4))}
 .stk.s1{background-image:url(/assets/sticky-1.webp);transform:rotate(-2deg)}
 .stk.s2{background-image:url(/assets/sticky-2.webp);transform:rotate(1.5deg);margin-left:8%}
 .stk.s3{background-image:url(/assets/sticky-3.webp);transform:rotate(-1deg)}
@@ -353,6 +356,14 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 @media (min-width:1001px) and (max-width:1100px){header.top .wrap{gap:12px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}.brand{gap:10px}.brand img{width:60px}header.top .nav{gap:9px}}
 @media (max-width:420px){header.top .wrap{gap:10px}.brand{gap:8px;min-width:0}.brand img{width:46px}.brand b{font-size:12.5px;letter-spacing:.03em}.brand small{font-size:9px;letter-spacing:.16em}.burger{padding:9px 11px;font-size:12.5px;flex:none}}
 @media (max-width:340px){.brand img{width:38px}.brand b{font-size:11.5px;letter-spacing:.02em}.brand small{letter-spacing:.1em}}
+</style>
+<style data-ts="1">
+/* textshadow.py: shadows drawn behind text, see source/textshadow.py */
+.fcard,.label-btn,.stk{filter:none!important;isolation:isolate}
+.label-btn{position:relative}
+.fcard::after,.label-btn::after,.stk::after{content:"";position:absolute;inset:0;z-index:-1;background:inherit;filter:var(--tsf);pointer-events:none}
+.pol{filter:none!important}
+.pol>img,.pol>picture>img,.pol::before{filter:var(--tsf)}
 </style>
 </head>
 <body>

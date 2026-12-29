@@ -11,7 +11,7 @@ import json, re, subprocess, sys, time, urllib.error, urllib.request
 from html.parser import HTMLParser
 
 HOST = "www.darijamesko.com"
-KEY = "4d5474a805890d4628b955fb73e1d6cd"
+KEY = "38c99b8ba7ce477b9d149c619b1b8bf9"
 BASE = f"https://{HOST}/"
 ENDPOINT = "https://www.bing.com/indexnow"
 SKIP = {"script", "style", "svg", "noscript", "header", "footer", "nav"}

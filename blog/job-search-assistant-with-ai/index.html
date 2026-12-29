@@ -27,6 +27,7 @@
 <meta name="theme-color" content="#2A0E28">
 <link rel="preload" href="/assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/prata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style data-pi="1">:root{--bg-smoke-low:url(/assets/smoke-low.webp);--bg-smoke-mid:url(/assets/smoke-mid.webp);}@media (max-width:600px){:root{--bg-smoke-low:url(/assets/smoke-low-m.webp);--bg-smoke-mid:url(/assets/smoke-mid-m.webp);}}</style>
 <style>
 @font-face {font-family: 'Prata';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/prata-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 @font-face {font-family: 'Lora';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/lora-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
@@ -145,7 +146,7 @@ a{color:inherit}
 /* companies */
 .companies{padding:70px 0 30px}
 .co-grid + *{margin-top:0}
-.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;opacity:.75;z-index:-1}
+.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;opacity:.75;z-index:-1}
 .co-grid{display:grid;grid-template-columns:1fr 1fr .82fr;gap:34px 40px;align-items:start}
 .topics{position:relative;margin-top:-30px}
 .topics img.paper{width:100%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));transform:rotate(3deg)}
@@ -173,7 +174,7 @@ a{color:inherit}
 
 /* individuals */
 .individuals{padding:110px 0 40px}
-.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
+.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
 .ind-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:center}
 .card.coach{width:100%;max-width:380px;justify-self:center}
 .story p{margin:0 0 18px;font-size:17px;color:var(--text-2);max-width:36em}
@@ -182,7 +183,7 @@ a{color:inherit}
 
 /* cta */
 .cta{position:relative;padding:90px 0 150px;isolation:isolate}
-.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:url(/assets/smoke-low.webp) center bottom/100% auto no-repeat;z-index:-1}
+.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:var(--bg-smoke-low) center bottom/100% auto no-repeat;z-index:-1}
 .cta .wrap{display:grid;grid-template-columns:.6fr 1.4fr;gap:50px;align-items:center}
 .cta .pol{transform:rotate(-5deg);width:min(300px,100%);justify-self:center}
 .cta .pol .tape{position:absolute;width:150px;top:-14px;left:50%;transform:translateX(-50%) rotate(3deg);z-index:1}
@@ -436,7 +437,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
       <p class="lab">Career tips</p>
       <h1 id="h1">Create your own job search assistant with AI</h1>
       <span class="meta">2 min read · 1 December 2025 · By Darija Meško</span>
-      <div class="ar-art"><img src="/assets/ind3-premium.webp" alt="A career plan with target companies, an action plan and an application tracker"></div>
+      <div class="ar-art"><img src="/assets/ind3-premium.webp" srcset="/assets/ind3-premium-m.webp 760w, /assets/ind3-premium.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="A career plan with target companies, an action plan and an application tracker"></div>
     </div>
   </section>
   <section class="ar-body">
@@ -469,7 +470,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
   </section>
   <section class="bl-cta" aria-label="Free CV review">
     <div class="wrap"><div class="box rv">
-      <img src="/assets/ind3-basic.webp" alt="" width="900" height="900" loading="lazy">
+      <img src="/assets/ind3-basic.webp" srcset="/assets/ind3-basic-m.webp 760w, /assets/ind3-basic.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="" width="900" height="900" loading="lazy">
       <div><h2>Want me to look at your CV?</h2><p>Send it to me for a free, honest review, and you will get practical feedback you can use straight away.</p><a href="mailto:darija@darijamesko.com?subject=CV%20review">Get a free review <span aria-hidden="true">→</span></a></div>
     </div></div>
   </section>

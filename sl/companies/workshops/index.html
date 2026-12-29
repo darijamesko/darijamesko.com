@@ -28,6 +28,7 @@
 <meta content="#2A0E28" name="theme-color"/>
 <link as="font" crossorigin="" href="/assets/fonts/lora-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/assets/fonts/prata-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<style data-pi="1">:root{--bg-smoke-low:url(/assets/smoke-low.webp);--bg-smoke-mid:url(/assets/smoke-mid.webp);}@media (max-width:600px){:root{--bg-smoke-low:url(/assets/smoke-low-m.webp);--bg-smoke-mid:url(/assets/smoke-mid-m.webp);}}</style>
 <style>
 @font-face {font-family: 'Prata';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/prata-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 @font-face {font-family: 'Lora';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/lora-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
@@ -146,7 +147,7 @@ a{color:inherit}
 /* companies */
 .companies{padding:70px 0 30px}
 .co-grid + *{margin-top:0}
-.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;opacity:.75;z-index:-1}
+.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;opacity:.75;z-index:-1}
 .co-grid{display:grid;grid-template-columns:1fr 1fr .82fr;gap:34px 40px;align-items:start}
 .topics{position:relative;margin-top:-30px}
 .topics img.paper{width:100%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));transform:rotate(3deg)}
@@ -174,7 +175,7 @@ a{color:inherit}
 
 /* individuals */
 .individuals{padding:110px 0 40px}
-.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
+.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
 .ind-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:center}
 .card.coach{width:100%;max-width:380px;justify-self:center}
 .story p{margin:0 0 18px;font-size:17px;color:var(--text-2);max-width:36em}
@@ -183,7 +184,7 @@ a{color:inherit}
 
 /* cta */
 .cta{position:relative;padding:90px 0 150px;isolation:isolate}
-.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:url(/assets/smoke-low.webp) center bottom/100% auto no-repeat;z-index:-1}
+.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:var(--bg-smoke-low) center bottom/100% auto no-repeat;z-index:-1}
 .cta .wrap{display:grid;grid-template-columns:.6fr 1.4fr;gap:50px;align-items:center}
 .cta .pol{transform:rotate(-5deg);width:min(300px,100%);justify-self:center}
 .cta .pol .tape{position:absolute;width:150px;top:-14px;left:50%;transform:translateX(-50%) rotate(3deg);z-index:1}
@@ -374,7 +375,7 @@ footer li a{text-decoration:none;opacity:.9}footer li a:hover{color:var(--gold-2
 
 /* process */
 .process{padding:90px 0 60px;position:relative;isolation:isolate}
-.process:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;opacity:.6;z-index:-1}
+.process:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;opacity:.6;z-index:-1}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;position:relative}
 .steps:before{content:"";position:absolute;left:8%;right:8%;top:34px;border-top:1.5px dashed rgba(212,175,106,.55);z-index:-1}
 .steps li{text-align:center;min-width:0}
@@ -410,8 +411,11 @@ footer li a{text-decoration:none;opacity:.9}footer li a:hover{color:var(--gold-2
 .pk-note{text-align:center;margin:40px auto 0;max-width:46em;color:var(--text-2);font-size:16px}
 
 /* contact block */
+.inm{margin:40px auto 0;max-width:42em;text-align:center;font-size:17px;line-height:1.65;color:var(--text)}
+.inm b{display:block;font-weight:400;font-family:'Shadows Into Light Two',cursive;font-size:22.1px;line-height:1.3;color:var(--gold-2);margin-bottom:6px}
+.inm a{color:var(--gold-2);text-decoration:underline;text-underline-offset:3px}
 .wk-contact{position:relative;padding:80px 0 130px;isolation:isolate}
-.wk-contact:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:url(/assets/smoke-low.webp) center bottom/100% auto no-repeat;z-index:-1}
+.wk-contact:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:var(--bg-smoke-low) center bottom/100% auto no-repeat;z-index:-1}
 .wk-contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .travel{position:relative;--tsf:drop-shadow(0 18px 26px rgba(0,0,0,.4));transform:rotate(-2deg)}
 .travel p{position:absolute;left:58%;right:9%;top:53%;bottom:17%;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Shadows Into Light Two',cursive;font-size:clamp(16px,1.7vw,21.2px);line-height:1.35;color:var(--ink);transform:rotate(-4deg)}
@@ -523,7 +527,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 </header>
 <main>
 <section aria-labelledby="h1" class="wk-hero">
-<img alt="" aria-hidden="true" class="smoke" height="875" src="/assets/smoke-work.webp" width="1400"/>
+<img alt="" aria-hidden="true" class="smoke" height="875" src="/assets/smoke-work.webp" srcset="/assets/smoke-work-m.webp 760w, /assets/smoke-work.webp 1400w" sizes="(max-width:600px) 250px, 1400px" width="1400"/>
 <div class="wrap">
 <div>
 <p class="kick">Delavnice za ekipe</p>
@@ -549,41 +553,42 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 </div>
 <div class="topic-grid">
 <div class="tcard talk rv">
-<div class="fr"><img alt="Sodelavci v živahnem pogovoru za sejno mizo" class="shot" height="742" loading="lazy" src="/assets/card-comm.webp" width="900"/>
+<div class="fr"><img alt="Sodelavci v živahnem pogovoru za sejno mizo" class="shot" height="742" loading="lazy" src="/assets/card-comm.webp" srcset="/assets/card-comm-m.webp 760w, /assets/card-comm.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <span class="hn">9 stopenj konflikta.<br/>Kje smo?</span>
 <div class="body"><h3>Komunikacija in konflikt</h3></div></div>
 <p class="tdesc">Z 9 stopnjami konflikta po Friedrichu Glaslu se vaša ekipa nauči prepoznati, kako daleč je nesoglasje že prišlo. V prvih 2 stopnjah ga ljudje rešijo sami, od 6. stopnje naprej pa je potrebna že pomoč HR ali zunanja pomoč, in prav zato je pravi trenutek tako pomemben.</p>
 </div>
 <div class="tcard styles rv d1">
-<div class="fr"><img alt="Šest barvnih silhuet glav na mizi ob beležki" class="shot" height="748" loading="lazy" src="/assets/card-styles.webp" width="900"/>
+<div class="fr"><img alt="Šest barvnih silhuet glav na mizi ob beležki" class="shot" height="748" loading="lazy" src="/assets/card-styles.webp" srcset="/assets/card-styles-m.webp 760w, /assets/card-styles.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <span class="hn">Usmerjevalec<br/>Povezovalec<br/>Podpornik<br/>Analitik</span>
 <div class="body"><h3>Osebnostni stili</h3></div></div>
 <p class="tdesc">Na podlagi modela DISC in 4 barv Thomasa Eriksona vsak najde svoj stil. Usmerjevalec varuje čas, Povezovalec energijo, Podpornik ljudi, Analitik pa natančnost. Ko vaša ekipa to vidi, veliko vsakodnevnih trenj preprosto izgine.</p>
 </div>
 <div class="tcard eq rv">
-<div class="fr"><img alt="Beležka z ročno narisanimi skicami o čustveni inteligenci" class="shot" height="746" loading="lazy" src="/assets/card-eq.webp" width="900"/>
+<div class="fr"><img alt="Beležka z ročno narisanimi skicami o čustveni inteligenci" class="shot" height="746" loading="lazy" src="/assets/card-eq.webp" srcset="/assets/card-eq-m.webp 760w, /assets/card-eq.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <span class="hn">1 Samozavedanje<br/>2 Samoobvladovanje<br/>3 Socialno zavedanje<br/>4 Upravljanje odnosov</span>
 <div class="body"><h3>Čustvena inteligenca</h3></div></div>
 <p class="tdesc">Po 4 stebrih Daniela Golemana začnemo pri telesu, saj se odzove, še preden pomislimo. Vsak si izriše zemljevid svojih sprožilcev, kot so status, nadzor, pravičnost, pripadnost in gotovost, ter se nauči stavka za premor za trenutek, ko se dvigne val jeze.</p>
 </div>
 <div class="tcard str rv d1">
-<div class="fr"><img alt="Črtast listek ob fotografiji pohodnika na gori ob sončnem vzhodu" class="shot" height="736" loading="lazy" src="/assets/card-strengths.webp" width="900"/>
+<div class="fr"><img alt="Črtast listek ob fotografiji pohodnika na gori ob sončnem vzhodu" class="shot" height="736" loading="lazy" src="/assets/card-strengths.webp" srcset="/assets/card-strengths-m.webp 760w, /assets/card-strengths.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <span class="hn"><span>Strategic<br/>Achiever<br/>Learner<br/>Relator</span><span>Empathy<br/>Focus<br/>Positivity<br/>Communication</span></span>
 <div class="body"><h3>Močne točke</h3></div></div>
 <p class="tdesc">S CliftonStrengths vsak odkrije svojih 10 najmočnejših talentov, motor, ki ga žene, in 5 področij, kjer potrebuje oporo drugih. Enakih 5 najmočnejših talentov v enakem vrstnem redu ima le približno 1 od 33 milijonov ljudi, zato je zemljevid vaše ekipe zares edinstven.</p>
 </div>
 <div class="tcard cultures rv">
-<div class="fr"><img alt="Star zemljevid sveta z rožnatimi črtami, ki povezujejo države" class="shot" height="728" loading="lazy" src="/assets/card-cultures.webp" width="900"/>
+<div class="fr"><img alt="Star zemljevid sveta z rožnatimi črtami, ki povezujejo države" class="shot" height="728" loading="lazy" src="/assets/card-cultures.webp" srcset="/assets/card-cultures-m.webp 760w, /assets/card-cultures.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <div class="body"><h3>Medkulturna komunikacija</h3></div></div>
 <p class="tdesc">S pomočjo modela Culture Map Erin Meyer pogledamo, kako neposredno ljudje govorijo, kako kritizirajo, ali nasprotujejo nadrejenemu in kako gradijo zaupanje. Dodam resnične zgodbe iz vodenja ekip iz Indije, s Filipinov in iz Pakistana v Dubaju.</p>
 </div>
 <div class="tcard more rv d1">
-<div class="fr"><img alt="Trije samolepilni listki na ozadju v zadimljeni slivovi barvi" class="shot" height="728" loading="lazy" src="/assets/card-more.webp" width="900"/>
+<div class="fr"><img alt="Trije samolepilni listki na ozadju v zadimljeni slivovi barvi" class="shot" height="728" loading="lazy" src="/assets/card-more.webp" srcset="/assets/card-more-m.webp 760w, /assets/card-more.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <span class="hn s1">Introvert</span><span class="hn s2">Ekstrovert</span><span class="hn s3">Nevro­raznoliki</span>
 <div class="body"><h3>Kaj nas še oblikuje</h3></div></div>
 <p class="tdesc">Na koncu sestavimo 5 plasti: stil, močne točke, kulturo, introvertiranost ali ekstrovertiranost ter vlogo in izkušnje. Ko vidimo celega človeka, postane jasno, zakaj isti stavek pri 2 sodelavcih izzveni tako različno.</p>
 </div>
 </div>
+<p class="inm rv"><b>V medijih</b> V reviji HR&amp;M je 21. decembra 2026 izšel moj članek o komunikaciji v večkulturnih ekipah: <a href="https://www.hrm-revija.si/medkulturna-komunikacija-zaposlovanje-tujcev" rel="noopener">Zaposlujemo tujce, vendar ali razumemo njihovo komunikacijo?</a></p>
 </div>
 </section>
 <section aria-labelledby="fam" class="band fam">
@@ -703,7 +708,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
   <section class="faq" data-aiv="1" aria-labelledby="faq"><div class="wrap"><div class="sec-head"><h2 id="faq" class="script">Najpogostejša vprašanja</h2></div><div class="faq-list"><details><summary>Koliko stane delavnica za ekipo?</summary><p>Paketi se začnejo pri 1.600 EUR za ekipo do 10 ljudi (Basic, 1 delavnica). Advanced stane 3.200 EUR, Premium pa 4.500 EUR, oba z 2 delavnicama in poročili CliftonStrengths. Vsakemu paketu lahko dodate še do 5 oseb. Pakete vzemite kot izhodišče, saj se potrebam vaše ekipe prilagodim.</p></details><details><summary>Kje in v katerem jeziku potekajo delavnice?</summary><p>V živo v vaših prostorih v Sloveniji ali na spletu, v slovenščini ali angleščini. Zato so primerne tudi za mednarodne in mešane ekipe.</p></details><details><summary>Ali lahko pomagate ekipi s sodelavci iz različnih držav?</summary><p>Da, to je ena mojih ključnih tem. Uporabljam model Culture Map Erin Meyer in lastne izkušnje z vodenjem ekip iz Indije, s Filipinov in iz Pakistana v Dubaju ter z delom v HR v Nemčiji. Pogledamo, kako neposredno ljudje govorijo, kritizirajo, nasprotujejo in gradijo zaupanje, da drobni nesporazumi ne prerastejo v napetost.</p></details><details><summary>Je to samo še en teambuilding?</summary><p>Ne. Vsaka delavnica je zgrajena okoli resničnih situacij vaše ekipe in se konča s 3 do 5 timskimi pravili, ki jih ekipa napiše sama, ter s povzetkom za vodjo. Tako se sprememba nadaljuje tudi v ponedeljek zjutraj.</p></details><details><summary>Kaj se zgodi pred delavnico?</summary><p>Najprej se pogovoriva, vi in jaz, o tem, kaj se dogaja v vaši ekipi. Nato ekipa izpolni kratko anonimno anketo o utripu ekipe, zato pridem pripravljena in že vem, kje jo čevelj žuli.</p></details><details><summary>Ali vodja vidi, kaj je povedal posameznik?</summary><p>Ne. Vodja dobi le agregirano sliko ekipe, nikoli odgovorov posameznikov. Kar je povedano na delavnici, ostane med nami.</p></details></div></div></section>
   <section aria-labelledby="ct" class="wk-contact">
 <div class="wrap">
-<div class="travel rv"><img alt="Razglednice z jadranske obale z vozovnico za vlak in posušeno cvetlico" height="699" loading="lazy" src="/assets/collage-travel.webp" width="900"/><p>Novi kraji, novi pogledi, boljše ekipe</p></div>
+<div class="travel rv"><img alt="Razglednice z jadranske obale z vozovnico za vlak in posušeno cvetlico" height="699" loading="lazy" src="/assets/collage-travel.webp" srcset="/assets/collage-travel-m.webp 760w, /assets/collage-travel.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/><p>Novi kraji, novi pogledi, boljše ekipe</p></div>
 <div class="rv d1">
 <h2 class="script" id="ct">Pišite <span>mi.</span></h2>
 <p class="txt">Pišite mi in mi povejte kaj malega o svoji ekipi in o tem, kaj se trenutno dogaja. Odgovorila vam bom osebno in skupaj bomo našli delavnico, ki vam najbolj ustreza.</p>

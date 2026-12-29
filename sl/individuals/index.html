@@ -28,6 +28,7 @@
 <meta content="#2A0E28" name="theme-color"/>
 <link as="font" crossorigin="" href="/assets/fonts/lora-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/assets/fonts/prata-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<style data-pi="1">:root{--bg-ind2-strip:url(/assets/ind2-strip.webp);--bg-smoke-low:url(/assets/smoke-low.webp);--bg-smoke-mid:url(/assets/smoke-mid.webp);}@media (max-width:600px){:root{--bg-ind2-strip:url(/assets/ind2-strip-m.webp);--bg-smoke-low:url(/assets/smoke-low-m.webp);--bg-smoke-mid:url(/assets/smoke-mid-m.webp);}}</style>
 <style>
 @font-face {font-family: 'Prata';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/prata-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 @font-face {font-family: 'Lora';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/lora-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
@@ -146,7 +147,7 @@ a{color:inherit}
 /* companies */
 .companies{padding:70px 0 30px}
 .co-grid + *{margin-top:0}
-.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;opacity:.75;z-index:-1}
+.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;opacity:.75;z-index:-1}
 .co-grid{display:grid;grid-template-columns:1fr 1fr .82fr;gap:34px 40px;align-items:start}
 .topics{position:relative;margin-top:-30px}
 .topics img.paper{width:100%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));transform:rotate(3deg)}
@@ -174,7 +175,7 @@ a{color:inherit}
 
 /* individuals */
 .individuals{padding:110px 0 40px}
-.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
+.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
 .ind-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:center}
 .card.coach{width:100%;max-width:380px;justify-self:center}
 .story p{margin:0 0 18px;font-size:17px;color:var(--text-2);max-width:36em}
@@ -183,7 +184,7 @@ a{color:inherit}
 
 /* cta */
 .cta{position:relative;padding:90px 0 150px;isolation:isolate}
-.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:url(/assets/smoke-low.webp) center bottom/100% auto no-repeat;z-index:-1}
+.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:var(--bg-smoke-low) center bottom/100% auto no-repeat;z-index:-1}
 .cta .wrap{display:grid;grid-template-columns:.6fr 1.4fr;gap:50px;align-items:center}
 .cta .pol{transform:rotate(-5deg);width:min(300px,100%);justify-self:center}
 .cta .pol .tape{position:absolute;width:150px;top:-14px;left:50%;transform:translateX(-50%) rotate(3deg);z-index:1}
@@ -375,7 +376,7 @@ body{background:#22071C url(/assets/ind2-bg.webp) center top/100% auto repeat-y}
 .bkrow b{display:block;font-family:Prata,Georgia,serif;font-weight:400;font-size:17px;line-height:1.2;color:var(--plum)}
 .bkrow span{display:block;font-size:13.5px;color:#C2457E;margin:4px 0 8px}
 .bkrow p{margin:0;font-size:14.5px;line-height:1.5;color:var(--ink-2)}
-.webstrip{display:flex;align-items:center;gap:18px;max-width:760px;margin:46px auto 0;padding:22px 34px;color:var(--ink);text-decoration:none;background:url(/assets/ind2-strip.webp) center/100% 100% no-repeat;--tsf:drop-shadow(0 10px 16px rgba(0,0,0,.4));transform:rotate(-1deg);transition:transform .3s}
+.webstrip{display:flex;align-items:center;gap:18px;max-width:760px;margin:46px auto 0;padding:22px 34px;color:var(--ink);text-decoration:none;background:var(--bg-ind2-strip) center/100% 100% no-repeat;--tsf:drop-shadow(0 10px 16px rgba(0,0,0,.4));transform:rotate(-1deg);transition:transform .3s}
 .webstrip:hover{transform:rotate(0) translateY(-3px)}
 .webstrip svg{width:40px;flex:none}
 .webstrip b{display:block;font-family:Prata,Georgia,serif;font-weight:400;font-size:18.7px}
@@ -384,7 +385,7 @@ body{background:#22071C url(/assets/ind2-bg.webp) center top/100% auto repeat-y}
 @media (max-width:900px){.svc{grid-template-columns:1fr;max-width:440px}}
 
 /* divider strip */
-.strip-div{display:block;width:100%;height:clamp(40px,6vw,90px);background:url(/assets/ind2-strip.webp) center/100% 100% no-repeat;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+.strip-div{display:block;width:100%;height:clamp(40px,6vw,90px);background:var(--bg-ind2-strip) center/100% 100% no-repeat;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
 
 /* starting out */
 .start{position:relative;padding:50px 0 60px;isolation:isolate}
@@ -573,7 +574,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 <p class="lead">Karierno svetovanje, pomoč pri življenjepisu in LinkedInu, priprava na razgovore in karierna preusmeritev, vse z osebo, ki je pri zaposlovanju sedela na vseh straneh mize.</p>
 </div>
 <div class="hc">
-<img alt="Darija Meško na dogodku za mreženje, poleg nje življenjepis, LinkedIn profil in video klic" fetchpriority="high" height="844" src="/assets/ind3-hero.webp" width="1500"/>
+<img alt="Darija Meško na dogodku za mreženje, poleg nje življenjepis, LinkedIn profil in video klic" fetchpriority="high" height="844" src="/assets/ind3-hero.webp" srcset="/assets/ind3-hero-m.webp 760w, /assets/ind3-hero.webp 1500w" sizes="(max-width:600px) 250px, 1500px" width="1500"/>
 <span aria-hidden="true" class="gh">Karierni cilji?</span>
 <ul aria-label="Karierni cilji" class="goals"><li style="top:15.0%">Nova služba?</li><li style="top:19.7%">Karierna preusmeritev?</li><li style="top:24.4%">Korak višje?</li><li style="top:28.9%">Več samozavesti?</li><li style="top:33.4%">Boljše ravnovesje med delom in življenjem?</li></ul>
 </div>
@@ -590,7 +591,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 <div class="top"><svg aria-hidden="true" viewbox="0 0 48 48"><rect fill="none" height="20" rx="2" stroke="currentColor" stroke-width="2" width="30" x="9" y="11"></rect><path d="M5 36h38l-3 4H8z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path></svg><span class="tape"><h3>Posvet</h3></span></div>
 <p class="desc">Osredotočeno video srečanje 1:1, dolgo približno 60 minut, na katerem razjasnimo vaše iskanje službe, določimo smer in praktične naslednje korake.</p>
 <ul class="inc"><li>Video posvet 1:1 (približno 60 minut)</li><li>Ustni pregled vašega življenjepisa, LinkedIna in spremnega pisma</li><li>Kako najti službo mimo zaposlitvenih oglasov</li><li>Kako uporabiti umetno inteligenco pri iskanju službe</li><li>Kako se pripraviti na razgovor</li></ul>
-<div class="art pic"><img alt="Darija si na posvetu 1:1 s stranko dela zapiske" height="900" loading="lazy" src="/assets/ind3-consult.webp" width="900"/></div>
+<div class="art pic"><img alt="Darija si na posvetu 1:1 s stranko dela zapiske" height="900" loading="lazy" src="/assets/ind3-consult.webp" srcset="/assets/ind3-consult-m.webp 760w, /assets/ind3-consult.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/></div>
 <div class="price"><b>50</b><small>EUR</small></div>
 <a class="pinkbtn buy" href="https://buy.stripe.com/28E5kCcoHbzD7wV6tUebu0o" rel="noopener">Kupite zdaj <span aria-hidden="true">→</span></a>
 </article>
@@ -598,7 +599,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 <div class="top"><svg aria-hidden="true" viewbox="0 0 48 48"><path d="M13 6h16l8 8v28H13z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path><path d="M29 6v8h8M18 22h14M18 28h14M18 34h9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg><span class="tape"><h3>Basic</h3></span></div>
 <p class="desc">Trdni temelji, da se boste lahko samozavestno predstavili in dobili več vabil na razgovore.</p>
 <ul class="inc"><li>Osebnostni test in pristop k prijavam</li><li>Prenova življenjepisa, ki ga ATS zlahka prebere</li><li>Poročilo o osebni blagovni znamki na LinkedInu</li><li>Pisanje spremnega pisma</li><li>Jasna navodila, kako se pravilno prijaviti</li></ul>
-<div class="art pic"><img alt="Življenjepis pred prenovo in po njej, poleg njega posodobljen LinkedIn profil" height="900" loading="lazy" src="/assets/ind3-basic.webp" width="900"/></div>
+<div class="art pic"><img alt="Življenjepis pred prenovo in po njej, poleg njega posodobljen LinkedIn profil" height="900" loading="lazy" src="/assets/ind3-basic.webp" srcset="/assets/ind3-basic-m.webp 760w, /assets/ind3-basic.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/></div>
 <div class="price"><s>150</s><b>105</b><small>EUR</small></div>
 <a class="pinkbtn buy" href="https://buy.stripe.com/00w14mcoHcDH7wVdWmebu0q" rel="noopener">Kupite zdaj <span aria-hidden="true">→</span></a>
 </article>
@@ -606,7 +607,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 <div class="top"><svg aria-hidden="true" viewbox="0 0 48 48"><path d="M14 9h20l8 10-18 21L6 19z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path><path d="M6 19h36M18 9l6 31M30 9l-6 31M14 9l4 10M34 9l-4 10" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"></path></svg><span class="tape"><h3>Premium</h3></span></div>
 <p class="desc">Celovita karierna podpora za večjo spremembo, karierno preusmeritev ali mednarodno priložnost, z mano ob strani na vsakem koraku.</p>
 <ul class="inc"><li><b>Vse iz paketa Basic in še</b></li><li>Uvodni video posvet 1:1 (30 minut)</li><li>Izbor ciljnih panog in podjetij</li><li>Pristop h kadrovskim agencijam</li><li>Iskanje službe mimo zaposlitvenih oglasov</li><li>Strategija uporabe umetne inteligence pri iskanju službe</li><li>Strategija mreženja na LinkedInu</li><li>Priprava in vaja za razgovor</li><li>Pregledni video posvet 1:1 (60 minut)</li></ul>
-<div class="art pic"><img alt="Celovit karierni načrt s ciljnimi podjetji, akcijskim načrtom, pripravo na razgovore in evidenco prijav" height="900" loading="lazy" src="/assets/ind3-premium.webp" width="900"/></div>
+<div class="art pic"><img alt="Celovit karierni načrt s ciljnimi podjetji, akcijskim načrtom, pripravo na razgovore in evidenco prijav" height="900" loading="lazy" src="/assets/ind3-premium.webp" srcset="/assets/ind3-premium-m.webp 760w, /assets/ind3-premium.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/></div>
 <div class="price"><s>500</s><b>250</b><small>EUR</small></div>
 <a class="pinkbtn buy" href="https://buy.stripe.com/14A28qfAT9rv3gFcSiebu0r" rel="noopener">Kupite zdaj <span aria-hidden="true">→</span></a>
 </article>
@@ -665,7 +666,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 </div>
 <div class="fr-art rv d1">
 <img alt="" class="ar" height="78" loading="lazy" src="/assets/ind2-arrow-pink.webp" width="288"/>
-<img alt="Življenjepis pred pregledom in po njem, poleg njega posodobljen LinkedIn profil" class="lp" height="900" loading="lazy" src="/assets/ind3-basic.webp" width="900"/>
+<img alt="Življenjepis pred pregledom in po njem, poleg njega posodobljen LinkedIn profil" class="lp" height="900" loading="lazy" src="/assets/ind3-basic.webp" srcset="/assets/ind3-basic-m.webp 760w, /assets/ind3-basic.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <div class="pinkn"><img alt="" height="610" loading="lazy" src="/assets/ind-pink.webp" width="841"/><ul><li>Jasnejši, močnejši življenjepis</li><li>LinkedIn, ki ga opazijo</li><li>Spremno pismo po meri</li><li>Konkretni nasveti za izboljšave</li></ul></div>
 </div>
 </div>
@@ -688,7 +689,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 <p>Kot HR strokovnjakinja in rekruterka vem, kaj podjetja v resnici iščejo. Kot karierna svetovalka vam pomagam vaše izkušnje, močne točke in cilje spremeniti v resnične priložnosti, pa naj gre za novo delovno mesto, karierno preusmeritev ali veliko selitev v tujino.</p>
 </div>
 <div class="exp rv d2">
-<img alt="" class="mp" height="540" loading="lazy" src="/assets/ind2-map.webp" width="900"/>
+<img alt="" class="mp" height="540" loading="lazy" src="/assets/ind2-map.webp" srcset="/assets/ind2-map-m.webp 760w, /assets/ind2-map.webp 900w" sizes="(max-width:600px) 250px, 900px" width="900"/>
 <div class="paper"><img alt="" class="pp" height="934" loading="lazy" src="/assets/ind3-exp.webp" width="700"/>
 <div class="t"><h3>Izkušnje</h3><ul><li style="top:26%">HR in zaposlovanje v različnih panogah</li><li style="top:43.5%">Zaposlovanje od pripravnikov do C-nivoja</li><li style="top:60%">Delo z več kot 30 narodnostmi in globalnimi ekipami</li><li style="top:76.5%">Karierno svetovanje in osebna blagovna znamka</li></ul></div>
 </div>

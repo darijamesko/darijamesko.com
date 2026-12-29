@@ -27,6 +27,7 @@
 <meta name="theme-color" content="#2A0E28">
 <link rel="preload" href="/assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/prata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style data-pi="1">:root{--bg-smoke-low:url(/assets/smoke-low.webp);--bg-smoke-mid:url(/assets/smoke-mid.webp);}@media (max-width:600px){:root{--bg-smoke-low:url(/assets/smoke-low-m.webp);--bg-smoke-mid:url(/assets/smoke-mid-m.webp);}}</style>
 <style>
 @font-face {font-family: 'Prata';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/prata-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 @font-face {font-family: 'Lora';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/lora-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
@@ -145,7 +146,7 @@ a{color:inherit}
 /* companies */
 .companies{padding:70px 0 30px}
 .co-grid + *{margin-top:0}
-.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;opacity:.75;z-index:-1}
+.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;opacity:.75;z-index:-1}
 .co-grid{display:grid;grid-template-columns:1fr 1fr .82fr;gap:34px 40px;align-items:start}
 .topics{position:relative;margin-top:-30px}
 .topics img.paper{width:100%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));transform:rotate(3deg)}
@@ -173,7 +174,7 @@ a{color:inherit}
 
 /* individuals */
 .individuals{padding:110px 0 40px}
-.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
+.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
 .ind-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:center}
 .card.coach{width:100%;max-width:380px;justify-self:center}
 .story p{margin:0 0 18px;font-size:17px;color:var(--text-2);max-width:36em}
@@ -182,7 +183,7 @@ a{color:inherit}
 
 /* cta */
 .cta{position:relative;padding:90px 0 150px;isolation:isolate}
-.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:url(/assets/smoke-low.webp) center bottom/100% auto no-repeat;z-index:-1}
+.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:var(--bg-smoke-low) center bottom/100% auto no-repeat;z-index:-1}
 .cta .wrap{display:grid;grid-template-columns:.6fr 1.4fr;gap:50px;align-items:center}
 .cta .pol{transform:rotate(-5deg);width:min(300px,100%);justify-self:center}
 .cta .pol .tape{position:absolute;width:150px;top:-14px;left:50%;transform:translateX(-50%) rotate(3deg);z-index:1}
@@ -373,7 +374,7 @@ footer li a{text-decoration:none;opacity:.9}footer li a:hover{color:var(--gold-2
 
 /* process */
 .process{padding:90px 0 60px;position:relative;isolation:isolate}
-.process:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;opacity:.6;z-index:-1}
+.process:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;opacity:.6;z-index:-1}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;position:relative}
 .steps:before{content:"";position:absolute;left:8%;right:8%;top:34px;border-top:1.5px dashed rgba(212,175,106,.55);z-index:-1}
 .steps li{text-align:center;min-width:0}
@@ -409,8 +410,11 @@ footer li a{text-decoration:none;opacity:.9}footer li a:hover{color:var(--gold-2
 .pk-note{text-align:center;margin:40px auto 0;max-width:46em;color:var(--text-2);font-size:16px}
 
 /* contact block */
+.inm{margin:40px auto 0;max-width:42em;text-align:center;font-size:17px;line-height:1.65;color:var(--text)}
+.inm b{display:block;font-weight:400;font-family:'Shadows Into Light Two',cursive;font-size:22.1px;line-height:1.3;color:var(--gold-2);margin-bottom:6px}
+.inm a{color:var(--gold-2);text-decoration:underline;text-underline-offset:3px}
 .wk-contact{position:relative;padding:80px 0 130px;isolation:isolate}
-.wk-contact:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:url(/assets/smoke-low.webp) center bottom/100% auto no-repeat;z-index:-1}
+.wk-contact:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:var(--bg-smoke-low) center bottom/100% auto no-repeat;z-index:-1}
 .wk-contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .travel{position:relative;--tsf:drop-shadow(0 18px 26px rgba(0,0,0,.4));transform:rotate(-2deg)}
 .travel p{position:absolute;left:58%;right:9%;top:53%;bottom:17%;margin:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Shadows Into Light Two',cursive;font-size:clamp(16px,1.7vw,21.2px);line-height:1.35;color:var(--ink);transform:rotate(-4deg)}
@@ -517,7 +521,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
 
 <main>
   <section class="wk-hero" aria-labelledby="h1">
-    <img class="smoke" src="/assets/smoke-work.webp" alt="" width="1400" height="875" aria-hidden="true">
+    <img class="smoke" src="/assets/smoke-work.webp" srcset="/assets/smoke-work-m.webp 760w, /assets/smoke-work.webp 1400w" sizes="(max-width:600px) 250px, 1400px" alt="" width="1400" height="875" aria-hidden="true">
     <div class="wrap">
       <div>
         <p class="kick">Workshops for teams</p>
@@ -544,41 +548,42 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
       </div>
       <div class="topic-grid">
         <div class="tcard talk rv">
-          <div class="fr"><img class="shot" src="/assets/card-comm.webp" alt="Colleagues in a lively conversation around a meeting table" width="900" height="742" loading="lazy">
+          <div class="fr"><img class="shot" src="/assets/card-comm.webp" srcset="/assets/card-comm-m.webp 760w, /assets/card-comm.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="Colleagues in a lively conversation around a meeting table" width="900" height="742" loading="lazy">
           <span class="hn">9 levels of conflict.<br>Where are we?</span>
           <div class="body"><h3>Communication and conflict</h3></div></div>
           <p class="tdesc">With Friedrich Glasl's 9 stages of conflict, your team learns to see how far a disagreement has gone. In the first 2 stages people solve it themselves, while from stage 6 on it already needs HR or outside help, which is exactly why timing matters so much.</p>
         </div>
         <div class="tcard styles rv d1">
-          <div class="fr"><img class="shot" src="/assets/card-styles.webp" alt="Six coloured head silhouettes on a desk next to a notebook" width="900" height="748" loading="lazy">
+          <div class="fr"><img class="shot" src="/assets/card-styles.webp" srcset="/assets/card-styles-m.webp 760w, /assets/card-styles.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="Six coloured head silhouettes on a desk next to a notebook" width="900" height="748" loading="lazy">
           <span class="hn">Driver<br>Connector<br>Supporter<br>Analyst</span>
           <div class="body"><h3>Personality styles</h3></div></div>
           <p class="tdesc">Based on DISC and Thomas Erikson's 4 colours, each person finds their style. The Driver guards time, the Connector guards energy, the Supporter guards people and the Analyst guards accuracy, and once your team sees this, a lot of everyday friction simply disappears.</p>
         </div>
         <div class="tcard eq rv">
-          <div class="fr"><img class="shot" src="/assets/card-eq.webp" alt="Notebook with hand-drawn emotional intelligence sketches" width="900" height="746" loading="lazy">
+          <div class="fr"><img class="shot" src="/assets/card-eq.webp" srcset="/assets/card-eq-m.webp 760w, /assets/card-eq.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="Notebook with hand-drawn emotional intelligence sketches" width="900" height="746" loading="lazy">
           <span class="hn">1 Self-awareness<br>2 Self-regulation<br>3 Social awareness<br>4 Relationships</span>
           <div class="body"><h3>Emotional intelligence</h3></div></div>
           <p class="tdesc">Following Daniel Goleman's 4 pillars, we start with the body, because it reacts before we think. Each person maps their own triggers, such as status, control, fairness, belonging and certainty, and learns a pause sentence for the moment the wave of anger rises.</p>
         </div>
         <div class="tcard str rv d1">
-          <div class="fr"><img class="shot" src="/assets/card-strengths.webp" alt="Lined note next to a photo of a hiker on a mountain at sunrise" width="900" height="736" loading="lazy">
+          <div class="fr"><img class="shot" src="/assets/card-strengths.webp" srcset="/assets/card-strengths-m.webp 760w, /assets/card-strengths.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="Lined note next to a photo of a hiker on a mountain at sunrise" width="900" height="736" loading="lazy">
           <span class="hn"><span>Strategic<br>Achiever<br>Learner<br>Relator</span><span>Empathy<br>Focus<br>Positivity<br>Communication</span></span>
           <div class="body"><h3>Strengths</h3></div></div>
           <p class="tdesc">With CliftonStrengths each person discovers their top 10 talents, the engine that drives them, and the 5 where they need cover from others. Only about 1 in 33 million people share the same top 5 in the same order, so your team map is truly one of a kind.</p>
         </div>
         <div class="tcard cultures rv">
-          <div class="fr"><img class="shot" src="/assets/card-cultures.webp" alt="Old world map with pink lines connecting countries" width="900" height="728" loading="lazy">
+          <div class="fr"><img class="shot" src="/assets/card-cultures.webp" srcset="/assets/card-cultures-m.webp 760w, /assets/card-cultures.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="Old world map with pink lines connecting countries" width="900" height="728" loading="lazy">
           <div class="body"><h3>Cross-cultural communication</h3></div></div>
           <p class="tdesc">Using Erin Meyer's Culture Map, we look at how directly people speak, how they criticise, whether they disagree with the boss and how they build trust. I add real stories from leading teams from India, the Philippines and Pakistan in Dubai.</p>
         </div>
         <div class="tcard more rv d1">
-          <div class="fr"><img class="shot" src="/assets/card-more.webp" alt="Three sticky notes on a smoky plum background" width="900" height="728" loading="lazy">
+          <div class="fr"><img class="shot" src="/assets/card-more.webp" srcset="/assets/card-more-m.webp 760w, /assets/card-more.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="Three sticky notes on a smoky plum background" width="900" height="728" loading="lazy">
           <span class="hn s1">Introvert</span><span class="hn s2">Extrovert</span><span class="hn s3">Neuro&shy;diverse</span>
           <div class="body"><h3>What else shapes us</h3></div></div>
           <p class="tdesc">In the end we put the 5 layers together, which are style, strengths, culture, introversion or extroversion, and role and experience. Seeing the whole person explains why the same sentence lands so differently with 2 colleagues.</p>
         </div>
       </div>
+      <p class="inm rv"><b>In the media</b> The Slovenian HR magazine HR&amp;M published my article about communication in multicultural teams on 21 December 2026: <a href="https://www.hrm-revija.si/medkulturna-komunikacija-zaposlovanje-tujcev" lang="sl" rel="noopener">Zaposlujemo tujce, vendar ali razumemo njihovo komunikacijo?</a> (in Slovenian).</p>
     </div>
   </section>
 
@@ -702,7 +707,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
   <section class="faq" data-aiv="1" aria-labelledby="faq"><div class="wrap"><div class="sec-head"><h2 id="faq" class="script">Most common questions</h2></div><div class="faq-list"><details><summary>What does a team workshop cost?</summary><p>Packages start at 1,600 EUR for a team of up to 10 people (Basic, 1 workshop). Advanced is 3,200 EUR and Premium is 4,500 EUR, both with 2 workshops and CliftonStrengths reports. You can add up to 5 more people to any package. Take the packages as a starting point, because I adapt to what your team needs.</p></details><details><summary>Where and in which language do the workshops take place?</summary><p>Live at your office in Slovenia or online, in Slovenian or English. That makes them a good fit for international and mixed teams too.</p></details><details><summary>Can you help a team with colleagues from different countries?</summary><p>Yes, this is one of my core topics. I use Erin Meyer's Culture Map and my own experience leading teams from India, the Philippines and Pakistan in Dubai and working in HR in Germany. We look at how directly people speak, criticise, disagree and build trust, so small misunderstandings stop turning into tension.</p></details><details><summary>Is this just another teambuilding day?</summary><p>No. Every workshop is built around your team's real situations and ends with 3 to 5 team rules that the team writes itself, plus a summary for the leader. That way the change continues on Monday morning.</p></details><details><summary>What happens before the workshop?</summary><p>We first talk, you and I, about what is happening in your team. Then your team fills in a short anonymous pulse survey, so I arrive prepared and already know where it hurts.</p></details><details><summary>Will the leader see what each person said?</summary><p>No. The leader only receives the aggregated picture of the team, never individual answers. What is said in the room stays in the room.</p></details></div></div></section>
   <section class="wk-contact" aria-labelledby="ct">
     <div class="wrap">
-      <div class="travel rv"><img src="/assets/collage-travel.webp" alt="Postcards from the Adriatic coast with a train ticket and a pressed flower" width="900" height="699" loading="lazy"><p>New places, new perspectives, better teams</p></div>
+      <div class="travel rv"><img src="/assets/collage-travel.webp" srcset="/assets/collage-travel-m.webp 760w, /assets/collage-travel.webp 900w" sizes="(max-width:600px) 250px, 900px" alt="Postcards from the Adriatic coast with a train ticket and a pressed flower" width="900" height="699" loading="lazy"><p>New places, new perspectives, better teams</p></div>
       <div class="rv d1">
         <h2 id="ct" class="script">Contact <span>me.</span></h2>
         <p class="txt">Write to me and tell me a little about your team and what is happening right now. I will get back to you personally, and together we will find the workshop that fits you best.</p>

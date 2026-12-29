@@ -26,6 +26,7 @@
 <meta name="theme-color" content="#2A0E28">
 <link rel="preload" href="/assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/prata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style data-pi="1">:root{--bg-about-bg:url(/assets/about-bg.webp);--bg-smoke-low:url(/assets/smoke-low.webp);--bg-smoke-mid:url(/assets/smoke-mid.webp);}@media (max-width:600px){:root{--bg-about-bg:url(/assets/about-bg-m.webp);--bg-smoke-low:url(/assets/smoke-low-m.webp);--bg-smoke-mid:url(/assets/smoke-mid-m.webp);}}</style>
 <style>
 @font-face {font-family: 'Prata';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/prata-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 @font-face {font-family: 'Lora';font-style: normal;font-display: swap;font-weight: 400;src:url(/assets/fonts/lora-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
@@ -144,7 +145,7 @@ a{color:inherit}
 /* companies */
 .companies{padding:70px 0 30px}
 .co-grid + *{margin-top:0}
-.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;opacity:.75;z-index:-1}
+.companies:before{content:"";position:absolute;left:0;right:0;top:120px;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;opacity:.75;z-index:-1}
 .co-grid{display:grid;grid-template-columns:1fr 1fr .82fr;gap:34px 40px;align-items:start}
 .topics{position:relative;margin-top:-30px}
 .topics img.paper{width:100%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));transform:rotate(3deg)}
@@ -172,7 +173,7 @@ a{color:inherit}
 
 /* individuals */
 .individuals{padding:110px 0 40px}
-.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:url(/assets/smoke-mid.webp) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
+.individuals:before{content:"";position:absolute;left:0;right:0;top:0;height:46vw;max-height:700px;background:var(--bg-smoke-mid) center/100% auto no-repeat;transform:scaleX(-1);opacity:.6;z-index:-1}
 .ind-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:center}
 .card.coach{width:100%;max-width:380px;justify-self:center}
 .story p{margin:0 0 18px;font-size:17px;color:var(--text-2);max-width:36em}
@@ -181,7 +182,7 @@ a{color:inherit}
 
 /* cta */
 .cta{position:relative;padding:90px 0 150px;isolation:isolate}
-.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:url(/assets/smoke-low.webp) center bottom/100% auto no-repeat;z-index:-1}
+.cta:before{content:"";position:absolute;left:0;right:0;bottom:0;height:20vw;background:var(--bg-smoke-low) center bottom/100% auto no-repeat;z-index:-1}
 .cta .wrap{display:grid;grid-template-columns:.6fr 1.4fr;gap:50px;align-items:center}
 .cta .pol{transform:rotate(-5deg);width:min(300px,100%);justify-self:center}
 .cta .pol .tape{position:absolute;width:150px;top:-14px;left:50%;transform:translateX(-50%) rotate(3deg);z-index:1}
@@ -288,7 +289,7 @@ footer li a{text-decoration:none;opacity:.9}footer li a:hover{color:var(--gold-2
 }
 
 /* ===== about page ===== */
-body{background:#22071C url(/assets/about-bg.webp) center top/max(100%,1200px) auto repeat-y}
+body{background:#22071C var(--bg-about-bg) center top/max(100%,1200px) auto repeat-y}
 main{overflow-x:clip}
 .uline{display:block;width:min(300px,70%);height:16px;overflow:visible}
 .paper{position:relative;background:url(/assets/ind2-paper.webp) center/100% 100% no-repeat;color:var(--ink);--tsf:drop-shadow(0 16px 24px rgba(0,0,0,.4))}
@@ -369,6 +370,9 @@ main{overflow-x:clip}
 .ab-s .sprig{position:absolute;left:-20px;bottom:-50px;width:120px;transform:rotate(-8deg);z-index:3;pointer-events:none}
 
 /* book */
+.inm{margin:40px auto 0;max-width:42em;text-align:center;font-size:17px;line-height:1.65;color:var(--text)}
+.inm b{display:block;font-weight:400;font-family:'Shadows Into Light Two',cursive;font-size:22.1px;line-height:1.3;color:var(--gold-2);margin-bottom:6px}
+.inm a{color:var(--gold-2);text-decoration:underline;text-underline-offset:3px}
 .ab-b{padding:40px 0 20px}
 .ab-b .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
 .bkv{position:relative;background:#FBF7F2;padding:12px 12px 14px;box-shadow:0 18px 30px rgba(0,0,0,.45);transform:rotate(-1.5deg)}
@@ -492,6 +496,7 @@ header.top .wrap{max-width:1320px}.brand small{white-space:nowrap}
     <div class="wrap">
       <div class="sh rv"><h2 id="cr">Experience and Credentials</h2><svg class="gline" viewBox="0 0 600 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C 160 2, 420 2, 598 7" fill="none" stroke="#D4AF6A" stroke-width="2" stroke-linecap="round"/></svg></div>
       <ul class="cr rv"><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="32" rx="3"/><path d="M6 18 H42"/><path d="M15 5 V12"/><path d="M33 5 V12"/><path d="M14 26 H20"/><path d="M28 26 H34"/><path d="M14 33 H20"/><path d="M29 30 L32 35 L37 28"/></svg><span><b>12+ years</b> of experience across different sectors and HR</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8 C 35 8, 43 14, 43 22 C 43 30, 35 36, 24 36 C 21 36, 18 35.5, 15.5 34.5 L7 39 L9.5 31.5 C 6.5 29, 5 26, 5 22 C 5 14, 13 8, 24 8 Z"/><circle cx="16" cy="22" r="1.4" fill="currentColor"/><circle cx="24" cy="22" r="1.4" fill="currentColor"/><circle cx="32" cy="22" r="1.4" fill="currentColor"/></svg><span><b>Thousands</b> of interviews conducted</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5 H30 L38 13 V43 H10 Z"/><path d="M30 5 V13 H38"/><path d="M21 17 C 15 15, 15 25, 21 23"/><path d="M24 16 L27 24 L30 16"/><path d="M16 30 H32"/><path d="M16 36 H28"/></svg><span><b>10,000+</b> CVs reviewed</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="15" r="6"/><circle cx="10" cy="20" r="4.5"/><circle cx="38" cy="20" r="4.5"/><path d="M13 40 C 13 28, 35 28, 35 40 Z"/><path d="M3 37 C 3 30, 9 28, 14 30"/><path d="M45 37 C 45 30, 39 28, 34 30"/></svg><span><b>1,000+</b> people hired or coached into new jobs</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M6 24 H42"/><path d="M24 6 C 16 14, 16 34, 24 42"/><path d="M24 6 C 32 14, 32 34, 24 42"/><path d="M9 14 H39"/><path d="M9 34 H39"/></svg><span>Worked with people of <b>30+ nationalities</b></span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="14" width="38" height="26" rx="3"/><path d="M17 14 V9 H31 V14"/><path d="M5 25 H43"/><path d="M21 25 V29 H27 V25"/></svg><span><b>Head of People and Culture</b> in the UAE</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M39.0 21.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M37.0 29.1 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M31.5 34.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M24.0 36.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M16.5 34.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M11.0 29.1 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M9.0 21.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M11.0 14.1 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M16.5 8.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M24.0 6.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M31.5 8.6 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/><path d="M37.0 14.1 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2-1 -2 1 .4-2.2 -1.6-1.5 2.2-.3 z" fill="currentColor" stroke="none"/></svg><span><b>People and Culture Business Partner</b> in Germany</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="19" r="12"/><circle cx="24" cy="19" r="7"/><path d="M16 28 L12 43 L18 40 L21 45 L24 31"/><path d="M32 28 L36 43 L30 40 L27 45 L24 31"/></svg><span><b>SPHRi</b> certified</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8 C 17 6, 12 9, 12 13 C 7 14, 5 19, 7 23 C 4 26, 5 32, 10 33 C 10 38, 15 41, 20 39 L22 39 Z"/><path d="M26 8 C 31 6, 36 9, 36 13 C 41 14, 43 19, 41 23 C 44 26, 43 32, 38 33 C 38 38, 33 41, 28 39 L26 39 Z"/><path d="M12 13 C 15 15, 17 15, 18 18"/><path d="M7 23 C 11 24, 14 22, 16 25"/><path d="M36 13 C 33 15, 31 15, 30 18"/><path d="M41 23 C 37 24, 34 22, 32 25"/><path d="M10 33 C 13 31, 16 32, 18 30"/><path d="M38 33 C 35 31, 32 32, 30 30"/></svg><span>Certified in <b>Emotional Intelligence</b> through Daniel Goleman Emotional Intelligence Courses (Key Step Media)</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12 C 18 8, 10 8, 4 10 V39 C 10 37, 18 37, 24 41 C 30 37, 38 37, 44 39 V10 C 38 8, 30 8, 24 12 Z"/><path d="M24 12 V41"/><path d="M9 16 C 13 15, 17 15, 20 17"/><path d="M28 17 C 31 15, 35 15, 39 16"/></svg><span><b>Book author</b> <i>From Jobless to Empowered</i>, the UAE edition</span></li></ul>
+      <p class="inm rv"><b>In the media</b> The Slovenian HR magazine HR&amp;M published my article about communication in multicultural teams on 21 December 2026: <a href="https://www.hrm-revija.si/medkulturna-komunikacija-zaposlovanje-tujcev" lang="sl" rel="noopener">Zaposlujemo tujce, vendar ali razumemo njihovo komunikacijo?</a> (in Slovenian).</p>
     </div>
   </section>
 
